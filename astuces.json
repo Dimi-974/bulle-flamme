@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "_aide": "Pour modifier les astuces : change le texte, ajoute ou retire des lignes, puis augmente 'version' de 1. module = granules, sel ou tous. action (facultatif) = entretien, analyses, historique, partage ou donnees. etiquette (facultatif) = texte de l'étiquette.",
+  "astuces": [
+    {
+      "id": "g-humidite",
+      "module": "granules",
+      "texte": "Range tes sacs au sec et surélevés du sol : un granulé qui prend l'humidité gonfle, brûle mal et fait plus de cendres."
+    },
+    {
+      "id": "g-creuset",
+      "module": "granules",
+      "texte": "Vide le cendrier et nettoie le creuset régulièrement : un creuset encrassé fait mal brûler les granulés."
+    },
+    {
+      "id": "g-vitre",
+      "module": "granules",
+      "texte": "Nettoie la vitre à froid, avec un chiffon humide trempé dans un peu de cendre ou un produit adapté aux vitres de poêle."
+    },
+    {
+      "id": "g-ramonage",
+      "module": "granules",
+      "texte": "Le ramonage est obligatoire, en général une à deux fois par an selon ton département. Garde le certificat : ton assurance peut le demander."
+    },
+    {
+      "id": "g-pro",
+      "module": "granules",
+      "texte": "Un entretien annuel par un professionnel aide ton poêle à durer plus longtemps et à moins consommer."
+    },
+    {
+      "id": "g-cendres",
+      "module": "granules",
+      "texte": "Beaucoup de cendres ou de dépôts durs dans le creuset ? Le granulé est peut-être en cause : compare tes marques dans Analyses.",
+      "action": "analyses"
+    },
+    {
+      "id": "g-prix",
+      "module": "granules",
+      "texte": "Les granulés sont souvent moins chers au printemps et en été qu'en plein hiver : c'est le bon moment pour refaire le stock."
+    },
+    {
+      "id": "g-certif",
+      "module": "granules",
+      "texte": "Un granulé de qualité porte souvent une certification sur le sac (ENplus, DINplus…) : un repère utile pour comparer."
+    },
+    {
+      "id": "g-avance",
+      "module": "granules",
+      "texte": "Garde un peu d'avance en hiver : pendant les grands froids, les livraisons peuvent prendre plus de temps."
+    },
+    {
+      "id": "s-vide",
+      "module": "sel",
+      "texte": "Ne laisse jamais le bac à sel vide : sans sel, la résine ne se régénère plus et l'eau redevient calcaire."
+    },
+    {
+      "id": "s-type",
+      "module": "sel",
+      "texte": "Utilise du sel spécial adoucisseur, en pastilles ou en blocs selon ce que demande la notice de ton appareil."
+    },
+    {
+      "id": "s-croute",
+      "module": "sel",
+      "texte": "Le niveau de sel ne baisse plus ? Une croûte s'est peut-être formée en surface : casse-la doucement avec un manche."
+    },
+    {
+      "id": "s-bac",
+      "module": "sel",
+      "texte": "Nettoie le bac à sel environ une fois par an pour retirer les dépôts au fond."
+    },
+    {
+      "id": "s-pro",
+      "module": "sel",
+      "texte": "Un contrôle annuel de l'adoucisseur (réglages, désinfection de la résine) prolonge sa durée de vie."
+    },
+    {
+      "id": "s-conso",
+      "module": "sel",
+      "texte": "Ta consommation de sel augmente sans raison ? Vérifie le réglage de dureté ou l'absence de fuite.",
+      "action": "analyses"
+    },
+    {
+      "id": "a-gestes",
+      "module": "tous",
+      "texte": "Dans l'Historique, touche une ligne pour la modifier, ou glisse-la vers la gauche pour la supprimer.",
+      "action": "historique"
+    },
+    {
+      "id": "a-couleurs",
+      "module": "tous",
+      "texte": "Dans Analyses, touche le petit carré de couleur de la légende pour changer la couleur d'une série.",
+      "action": "analyses"
+    },
+    {
+      "id": "a-comparer",
+      "module": "tous",
+      "texte": "Active « Comparer » dans Analyses pour voir ta saison face à celle de l'année d'avant, à la même date.",
+      "action": "analyses"
+    },
+    {
+      "id": "a-sauvegarde",
+      "module": "tous",
+      "texte": "Pense à exporter une sauvegarde de temps en temps, surtout avant de changer de téléphone.",
+      "action": "donnees"
+    },
+    {
+      "id": "a-tuiles",
+      "module": "tous",
+      "texte": "Touche une tuile du Tableau pour voir son détail, ou ses petits points pour changer de période."
+    },
+    {
+      "id": "a-rappels",
+      "module": "tous",
+      "texte": "Les rappels d'entretien se règlent dans l'onglet Entretien : tu choisis le délai entre deux entretiens.",
+      "action": "entretien"
+    }
+  ]
+}
