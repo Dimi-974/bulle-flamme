@@ -1,0 +1,14 @@
+{
+  "_aide": "Liste « Nos applications » de Bulle & Flamme. Pour chaque appli : id = nom du paquet Android, nom, texte (une phrase), emoji (si pas d'icône), couleur (#RRGGBB), statut = dispo ou bientot, icone (facultatif, https), lien (facultatif, sinon la fiche Play Store).",
+  "version": 1,
+  "applis": [
+    {
+      "id": "fr.dimitri.bulle_flamme",
+      "nom": "Bulle & Flamme",
+      "texte": "Le suivi des granulés et du sel d'adoucisseur.",
+      "emoji": "🔥",
+      "couleur": "#FFB300",
+      "statut": "dispo"
+    }
+  ]
+}
